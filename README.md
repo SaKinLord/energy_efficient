@@ -85,15 +85,16 @@ This project focuses on predicting the heating load (Y1) and cooling load (Y2) o
 You can install these dependencies using pip:
 ```bash
 pip install pandas numpy matplotlib seaborn scikit-learn xgboost
-Use code with caution.
-Markdown
-How to Run
+```
+
+## How to Run
 Ensure all dependencies are installed (see Requirements section).
-Place the dataset file ENB2012_data.csv in the same directory as the Python script Energy_Efficient.py.
-Run the script from your terminal:
-python Energy_Efficient.py
-Use code with caution.
-Bash
+Place the dataset file `ENB2012_data.csv` in the same directory as `src/Energy_Efficient.py` (or adjust the path), then run:
+
+```bash
+python src/Energy_Efficient.py
+```
+
 The script will:
 Print dataset information and descriptive statistics.
 Display various exploratory data visualizations.
